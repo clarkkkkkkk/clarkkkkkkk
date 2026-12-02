@@ -3,11 +3,11 @@
 <h1 align="center">Hello, I'm Clark</h1>
 
 <p align="center">
-  💻 Software Engineer<br>
+  💻 AI Software Engineer<br>
   <img src="https://komarev.com/ghpvc/?username=clarkkkkkkk&style=flat-square&color=red" />
 </p>
 
-<h2 align="center">🚀 Reach me out or Follow me @:</h2>
+<h2 align="center">Reach me out or Follow me @:</h2>
 <div align="center">
   <a href="https://www.tiktok.com/@clarkkentttttttttttttttt" target="_blank"><img src="https://img.shields.io/static/v1?message=TikTok&logo=tiktok&label=&color=000000&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="tiktok logo"  /></a>
   <a href="https://www.clarkkentibale.com/" target="_blank"><img src="https://img.shields.io/static/v1?message=Portfolio&logo=github&label=&color=24292E&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="Portfolio" /></a>
